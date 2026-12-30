@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="apocalypseloot"
+version="1.0.0"
+displayName="Apocalypse Structure Loot"
+description='''Automatically injects balanced modded loot from TaCZ, Trydeas Meleez, Farmer's Delight, Thirst Was Reclaimed, Everything Copper, Sophisticated Backpacks, and Ad Astra into vanilla and modded structure chests.'''
+
+[[dependencies.apocalypseloot]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.apocalypseloot]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
